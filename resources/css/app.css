@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none;
+}
+
+body {
+    background-color: #f8fafc;
+}
+.btn-facebook {
+    background-color: #1877F2;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 16pt !important;
+    font-weight: bold !important;
+}
+
+@layer components {
+    .alert-error {
+        @apply bg-red-300 border-red-50 text-red-950;
+    }
+    .alert-warning {
+        @apply bg-yellow-200 border-orange-200 text-yellow-800;
+    }
+    .bg-primary {
+        background-color: rgb(30 64 175);
+    }
+    .btn-primary {
+      @apply inline-block rounded bg-blue-800 px-6 pb-2 pt-2.5 text-xs font-medium uppercase leading-normal
+       text-white shadow-[0_4px_9px_-4px_#3b71ca] transition duration-150 ease-in-out hover:bg-blue-600
+       hover:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.3),0_4px_18px_0_rgba(59,113,202,0.2)] focus:bg-blue-600
+       focus:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.3),0_4px_18px_0_rgba(59,113,202,0.2)] focus:outline-none focus:ring-0
+        active:bg-blue-700 active:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.3),0_4px_18px_0_rgba(59,113,202,0.2)]
+        dark:shadow-[0_4px_9px_-4px_rgba(59,113,202,0.5)]
+        dark:hover:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.2),0_4px_18px_0_rgba(59,113,202,0.1)]
+        dark:focus:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.2),0_4px_18px_0_rgba(59,113,202,0.1)]
+        dark:active:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.2),0_4px_18px_0_rgba(59,113,202,0.1)];
+    }
+    .btn-secondary {
+        @apply inline-block rounded bg-blue-100 px-6 pb-2 pt-2.5 text-xs font-medium uppercase leading-normal
+        text-blue-700 transition duration-150 ease-in-out hover:bg-blue-100 focus:bg-blue-100
+        focus:outline-none focus:ring-0 active:bg-blue-200;
+    }
+    #modal-container {
+        margin-bottom: auto;
+    }
+ /* Table Styles */
+    .table {
+        @apply w-full divide-y divide-gray-200 mb-4;
+    }
+
+    .table th {
+        @apply p-2 py-3 bg-gray-50 text-left text-xs leading-4 font-medium text-gray-500 uppercase tracking-wider ;
+    }
+    .table td {
+        @apply p-2 py-4 border;
+    }
+
+    .table tbody {
+        @apply bg-white divide-y divide-gray-200;
+    }
+
+    .table tbody tr:nth-child(even) {
+        @apply bg-gray-50;
+    }
+
+    a {
+        @apply cursor-pointer;
+    }
+}

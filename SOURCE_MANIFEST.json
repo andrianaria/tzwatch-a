@@ -1,0 +1,784 @@
+{
+  "project": "tzwatch-a",
+  "displayBrand": "Roll&Rock",
+  "edition": "cleaned source baseline; runtime adaptation deferred",
+  "originCommit": "9913380566d1e46fa7466dc15e9991e8ae750643",
+  "license": "MIT",
+  "checks": {
+    "phpSyntaxFiles": 185,
+    "javascriptSyntaxFiles": 6,
+    "composerValidation": "valid; inherited exact-version and wildcard warnings",
+    "runtimeTests": "not run; dependencies and external services not installed or configured"
+  },
+  "sourceLines": {
+    "method": "Nonblank and noncomment lines in app/bootstrap/config/database/public/resources/routes PHP/JS/CSS; excludes published vendor views, tests, docs, scripts, dependency code and lockfiles; includes Laravel/Jetstream scaffolding",
+    "byDirectory": {
+      "app": 2182,
+      "bootstrap": 17,
+      "config": 598,
+      "database": 384,
+      "public": 14,
+      "resources": 2631,
+      "routes": 58
+    },
+    "total": 5884
+  },
+  "testScope": "15 existing test classes, primarily framework authentication/profile/API tokens and generic examples; not provider workflow coverage",
+  "privacy": "No bundled environment files, account seed records, provider identifiers, credentials, business exports, databases or client media. Factories and tests are synthetic framework fixtures.",
+  "runtimeConstraints": [
+    "PHP/Composer and provider SDKs require target-workspace confirmation",
+    "MySQL and provider applications required for retained workflows",
+    "Generic CDN and provider endpoints require network",
+    "Connected-account authorization needs review before multiuser use"
+  ],
+  "sourceFiles": [
+    {
+      "path": "app/Actions/Fortify/CreateNewUser.php",
+      "sha256": "de57e52100d4f356a8d98c9e5c56a7c93bcba0e20f8e9b782a2d5574e7249347"
+    },
+    {
+      "path": "app/Actions/Fortify/PasswordValidationRules.php",
+      "sha256": "5c74fd22317d1648c1df41cae6882e950081d4c2bf8d481be76204a8e2534a66"
+    },
+    {
+      "path": "app/Actions/Fortify/ResetUserPassword.php",
+      "sha256": "6ce42b4d4325c431fbc32d89f3584b432aaccf8f1d63258262544a0f3f152fc3"
+    },
+    {
+      "path": "app/Actions/Fortify/UpdateUserPassword.php",
+      "sha256": "057624e208f36627246383521e90bb720f9972ca6716b0fd56c4aa7c0b86d4a1"
+    },
+    {
+      "path": "app/Actions/Fortify/UpdateUserProfileInformation.php",
+      "sha256": "cfc8173ba5a4490efa8f0c421402371e7e53b73a2735e00344dbc600910488fb"
+    },
+    {
+      "path": "app/Actions/Jetstream/DeleteUser.php",
+      "sha256": "68a3f3e3779e483ad4e880eff8ff2b1591e02bbdbdee5fa92ad9343ade11911d"
+    },
+    {
+      "path": "app/Console/Kernel.php",
+      "sha256": "9e0488a4a187421215b8d896ec681c64da6b90527b27013a20a4dcee08fa17e1"
+    },
+    {
+      "path": "app/Exceptions/Handler.php",
+      "sha256": "e61ed0430e8da3ead07e49e068ab42457e5c4e5e5f2973382137e5d2dd4cb377"
+    },
+    {
+      "path": "app/Helpers/StarRatingHelper.php",
+      "sha256": "46aa536f9dd4b331ec7232eb670f4b37a7a106d6c54ab179f53929a7d1a0dbf0"
+    },
+    {
+      "path": "app/Http/Controllers/ConnectionController.php",
+      "sha256": "29dcd58acb919f955faabdea6de34db98bcd42d31224eae6d290a44ce61893df"
+    },
+    {
+      "path": "app/Http/Controllers/Controller.php",
+      "sha256": "eb401c43a2b3b52da4890f315dc262e4d7a5f455e9375f23af65cf95ebaa8ffc"
+    },
+    {
+      "path": "app/Http/Controllers/FacebookCommentsController.php",
+      "sha256": "1b6e7e689b7ab3b39d55a953f550e6cf85e2772a2b75e8823137e38b760704fc"
+    },
+    {
+      "path": "app/Http/Controllers/FacebookController.php",
+      "sha256": "004995076369eeb479e3204e09a1b08d416818a5a7959e4730522e923bea1c44"
+    },
+    {
+      "path": "app/Http/Controllers/FacebookPageController.php",
+      "sha256": "695e848e936be9fb118e3df9d42505d7fd2e89649ef970cf01302f1e4c62b8f2"
+    },
+    {
+      "path": "app/Http/Controllers/FacebookPostsController.php",
+      "sha256": "88aaa3c96194f332c55331efe52caa8a429990645bd419238e38eab119201d4e"
+    },
+    {
+      "path": "app/Http/Controllers/GoogleController.php",
+      "sha256": "7f014639fc9a4bff9e9212f0eb0302c7435c9847f994a86388444467a2dae5bc"
+    },
+    {
+      "path": "app/Http/Controllers/InstagramCommentsController.php",
+      "sha256": "4e395862deea83af039914b1d06a606e2e7c72d50e46f720ddf8c25a411d2513"
+    },
+    {
+      "path": "app/Http/Controllers/InstagramController.php",
+      "sha256": "23aa33c0344054ee369fc958f7604de9b7a9f58b301690062dd94d0ebbda02fd"
+    },
+    {
+      "path": "app/Http/Controllers/InstagramMediaController.php",
+      "sha256": "af3047784f93b51c83910b2e31bcc0645368700c9fede843aa40c763dd4493d2"
+    },
+    {
+      "path": "app/Http/Controllers/ReviewController.php",
+      "sha256": "35df4253fd9efad9c783cc7e084636c3612599d78678231e407339256527febd"
+    },
+    {
+      "path": "app/Http/Kernel.php",
+      "sha256": "0b21035164551e1c145aeede343765cb8005f04eff672a9c04c7bf3fb9eab38a"
+    },
+    {
+      "path": "app/Http/Livewire/AddGooglePlaceModal.php",
+      "sha256": "29a714594c47c1fe4a09de6c16c4c29939223d856fa536c8d3b9536a7343225c"
+    },
+    {
+      "path": "app/Http/Livewire/FacebookComments.php",
+      "sha256": "eee7af989e1a16753b5622754228a672e4e7473d91419676cf0bae315488c756"
+    },
+    {
+      "path": "app/Http/Livewire/FacebookPage.php",
+      "sha256": "abf8d5c18f1958f7a21e3675b862fd21ca002e55e6eae9c51f394869b2f9e6ff"
+    },
+    {
+      "path": "app/Http/Livewire/FacebookPosts.php",
+      "sha256": "802c9f0c690272946b618ed06ad1a3b9a51d639468740f40d8febd95fed3b66d"
+    },
+    {
+      "path": "app/Http/Livewire/GooglePlacesSummary.php",
+      "sha256": "dccf7e03da882fbf779d8957620b76d48e9c9394be3a3365d5fd50f7054136e2"
+    },
+    {
+      "path": "app/Http/Livewire/InstagramComments.php",
+      "sha256": "6abad8badb6c7a455e0e44c278cab4f742f9de47784cdd6ed0a8cf7dd2fa6adf"
+    },
+    {
+      "path": "app/Http/Livewire/InstagramMedia.php",
+      "sha256": "d3309e440e679a081d8e1e4464b275ebe2733664b8a8067b773fd246997d414b"
+    },
+    {
+      "path": "app/Http/Livewire/ReviewPage.php",
+      "sha256": "ddb47d5f1ffff0c580653382d040d7622bcb90d00fa7b6279f16544bd9cffa75"
+    },
+    {
+      "path": "app/Http/Livewire/Tabs.php",
+      "sha256": "8a5def30a62c200f9fbaed8866ee1da317241026241adb25018831ace8798e6e"
+    },
+    {
+      "path": "app/Http/Livewire/Toast.php",
+      "sha256": "a0e3b553d097946388a1b872a9101e574936c5a8d637a609180f3be3fca18273"
+    },
+    {
+      "path": "app/Http/Middleware/Authenticate.php",
+      "sha256": "c69d845968ffde805f6a18a062a42023ee921f990a0f41ff61bdd23de24f3394"
+    },
+    {
+      "path": "app/Http/Middleware/EncryptCookies.php",
+      "sha256": "958e86e38afd4321b443b8c4aaef17fc956bbac93410d54af2f74213c52e9b87"
+    },
+    {
+      "path": "app/Http/Middleware/PreventRequestsDuringMaintenance.php",
+      "sha256": "63a907517beed52be7dad5dbda73e9ecd504b1cece86a80c007526998e146974"
+    },
+    {
+      "path": "app/Http/Middleware/RedirectIfAuthenticated.php",
+      "sha256": "8875f7d265d5222ef41ca7f401908fd600e5d831f5694e322e6ddd607a1968bb"
+    },
+    {
+      "path": "app/Http/Middleware/TrimStrings.php",
+      "sha256": "107bf2dc8b970b2956548ab63221b350587f1fb94792f786f047723da5e2c615"
+    },
+    {
+      "path": "app/Http/Middleware/TrustHosts.php",
+      "sha256": "899cfaccd4420dfa7c15c0e650e22e5397bdc699344576518b8f972be45b17dc"
+    },
+    {
+      "path": "app/Http/Middleware/TrustProxies.php",
+      "sha256": "9ba084335e120f472f21ced3e062e07dca6333e8ba91029e44dfec485f9c6485"
+    },
+    {
+      "path": "app/Http/Middleware/ValidateSignature.php",
+      "sha256": "b63174bf5ac6fbb47dc97cc29e243d68500c27fa1845961a789df1587b8a35d4"
+    },
+    {
+      "path": "app/Http/Middleware/VerifyCsrfToken.php",
+      "sha256": "4cf686438284e60066d1851141afb196540df76bb0c923dd761d6fea82558f40"
+    },
+    {
+      "path": "app/Models/ConnectedInstagramAccount.php",
+      "sha256": "d3144713d3455446e9563e27eed8dbaa5b89e491e550eb69262c1953df813910"
+    },
+    {
+      "path": "app/Models/FacebookConnection.php",
+      "sha256": "7067892b3d5e9cf96eeb4fa50c2ef586089526af79b6238e9066b394c7b382be"
+    },
+    {
+      "path": "app/Models/GoogleAccessToken.php",
+      "sha256": "5c7d52166ea4014657596d97503b5a79e94b11d7f3581651d26b4ad891c01333"
+    },
+    {
+      "path": "app/Models/GooglePlace.php",
+      "sha256": "5ab2b7432741d8dca52d3db07500d092817614a20bcc466836cfb99698512bcb"
+    },
+    {
+      "path": "app/Models/User.php",
+      "sha256": "853a33abe50c34fa4f8c6ce538c938d3554d87ef12bd75cd9d55f25ee03b97cb"
+    },
+    {
+      "path": "app/Providers/AppServiceProvider.php",
+      "sha256": "b018b06e83dc99f8231a7721b20b48b9d1ef11ad96aaa3d8ca9286d706d58350"
+    },
+    {
+      "path": "app/Providers/AuthServiceProvider.php",
+      "sha256": "5d44e4fac82838d15cbd319fdc152fc29f93945c09c2dbecf92132a18c6ab314"
+    },
+    {
+      "path": "app/Providers/BroadcastServiceProvider.php",
+      "sha256": "1839af2f801cb9fff772430aa25aa7529b1e7937b2441555c70af4fae1541a99"
+    },
+    {
+      "path": "app/Providers/EventServiceProvider.php",
+      "sha256": "bc19a4318236b69e54124acdc4a214755db94661da0686951e0ea0021a1d8e60"
+    },
+    {
+      "path": "app/Providers/FacebookProvider.php",
+      "sha256": "659f84a48f38b3c9a040f61f52ae60c915e98f682e87661f7e102f4da0c88b2a"
+    },
+    {
+      "path": "app/Providers/FortifyServiceProvider.php",
+      "sha256": "d2a65cdaadb50487a9b980937a113bab33a81c00704c0613a8823d8f3526d76e"
+    },
+    {
+      "path": "app/Providers/JetstreamServiceProvider.php",
+      "sha256": "97757e039ac331ebf2466720b7dba79e99e0419e31d0b06e3bf9b5136f5e852f"
+    },
+    {
+      "path": "app/Providers/RouteServiceProvider.php",
+      "sha256": "57775afc60bc2e926b4c08476a0b611dfac194fac15636c7cbe91927702b1bfa"
+    },
+    {
+      "path": "app/Services/GoogleBusinessService.php",
+      "sha256": "e316893564ace833a4b05fa0eecc4658f9d6fafd7e5fa4baa49db200be2ee921"
+    },
+    {
+      "path": "app/Services/GooglePlacesService.php",
+      "sha256": "9127d712ec4b2b6fe2ad85aec22128a419546a8c2ef2e6f64fec75babe1f85c2"
+    },
+    {
+      "path": "app/Support/Collection.php",
+      "sha256": "4778a7577e25c5ab88e7346f2063318a69ee0814f2f3e20395b776263896ebb6"
+    },
+    {
+      "path": "app/View/Components/AppLayout.php",
+      "sha256": "c57c4ac36e5603ca09b66674a3a01b427528948ecf1f7a93d06d52818d9319b5"
+    },
+    {
+      "path": "app/View/Components/GuestLayout.php",
+      "sha256": "35663740cd39dc5f726b24e402babb41d0af62e09567c0e717235586fa3d9f80"
+    },
+    {
+      "path": "bootstrap/app.php",
+      "sha256": "e346d041676171a900406bba87f0658b6d3aebef79bed7e7081213e7ac3c7951"
+    },
+    {
+      "path": "config/app.php",
+      "sha256": "63da089061b5312ef5439057e9ed1b33a91340b620aff922237833c231f3e3ae"
+    },
+    {
+      "path": "config/auth.php",
+      "sha256": "a12205af895da53dd472f0a55a2e4a51adc979c616cf9d9c09cb7ae9b8bdabf9"
+    },
+    {
+      "path": "config/broadcasting.php",
+      "sha256": "d27413cc5203b58d5458541e9cf0573036a358584ebe4a06424ad05eef4f81ce"
+    },
+    {
+      "path": "config/cache.php",
+      "sha256": "51714aa452a89464d270b1f7afe570876423a792d83c304e682a8b78cd134df6"
+    },
+    {
+      "path": "config/cors.php",
+      "sha256": "7a1b9af42b73b20126219eca484ea7eb02c25a5d179eab1ac00251779d808c49"
+    },
+    {
+      "path": "config/database.php",
+      "sha256": "fb2684d2c3fc7e4359342a49629c08c2293ff2b6a6e55faa8368e81af13374d5"
+    },
+    {
+      "path": "config/filesystems.php",
+      "sha256": "16c11e34d3544712e925282c70b6c3864dc4e6ca1dda9edeaaf4154a47c0f1bb"
+    },
+    {
+      "path": "config/fortify.php",
+      "sha256": "411ff26af0089e494c811da11106b9b94b958ad8aef9fd39afd50e0dc93bce7a"
+    },
+    {
+      "path": "config/hashing.php",
+      "sha256": "6179fbf205a72d2db2f19b4787dc416811013cd05c82fb919b4d012832421ce8"
+    },
+    {
+      "path": "config/jetstream.php",
+      "sha256": "bd6bb440a2f363176b5f3aae13887d57f5db40deb808dbf31e81730e6059218e"
+    },
+    {
+      "path": "config/logging.php",
+      "sha256": "78d93d69386ab0dc2069713fd0c3c9f012d682e7f103ce0b4b59109ce077c618"
+    },
+    {
+      "path": "config/mail.php",
+      "sha256": "3640690214803c61099827f5660148018724d72ba69b28730ac813a006815901"
+    },
+    {
+      "path": "config/queue.php",
+      "sha256": "8c6f5b82008318a67fbeee5a4bf6113b462d8fbe5d09babd79f71234f3f7089f"
+    },
+    {
+      "path": "config/sanctum.php",
+      "sha256": "07c8277e780397830daec28c86e5f8157d133b752241fdacfbd764bb315414ad"
+    },
+    {
+      "path": "config/services.php",
+      "sha256": "e3998697d4b9e11c7c738c1d9aec3a1e24319acda3857866c9db659f987c60d5"
+    },
+    {
+      "path": "config/session.php",
+      "sha256": "6b9204cbdebf9f213ac12437eb8582a46392e41fffd578af24a70aefb83913bc"
+    },
+    {
+      "path": "config/view.php",
+      "sha256": "31296429fea0b7bc8392bdf63c5a664524c84634cdcd8d54c51d73d762c4b2ef"
+    },
+    {
+      "path": "database/factories/UserFactory.php",
+      "sha256": "14d246b6f0572e76cd0c6fc89d46f7a67f62018ac78cf51b3ac266ed21360dcf"
+    },
+    {
+      "path": "database/migrations/2014_10_12_000000_create_users_table.php",
+      "sha256": "d6ef0e7bcc797f76d8711e101733b02d4a3dd744a0f52ffb5df948a817ce36fb"
+    },
+    {
+      "path": "database/migrations/2014_10_12_100000_create_password_reset_tokens_table.php",
+      "sha256": "dca550bb71abdc837debddc9baa9e14f85dd121cd78dc811cdae07a54656252a"
+    },
+    {
+      "path": "database/migrations/2014_10_12_200000_add_two_factor_columns_to_users_table.php",
+      "sha256": "3d977eb860d3ff6f52fb6782151d9b2d588213b938aab496a342ca9d2a23bf7b"
+    },
+    {
+      "path": "database/migrations/2019_08_19_000000_create_failed_jobs_table.php",
+      "sha256": "1b2dc826a38de3e6cdd351fc5e0b96689440086e8027454453347036f1860ef3"
+    },
+    {
+      "path": "database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php",
+      "sha256": "5a9c64d94d29ec6c435625b8a4d0d3c898b9bad042b5a3ac64f11d39c2b3610f"
+    },
+    {
+      "path": "database/migrations/2023_07_04_160843_create_sessions_table.php",
+      "sha256": "293923a1544ca6a69c25c60c65c1e1fd75f14968820dea122977c0a2d33183ce"
+    },
+    {
+      "path": "database/migrations/2023_08_09_023420_create_connected_instagram_accounts_table.php",
+      "sha256": "c278b5b283da030e360f5c6a9d5d0d8e438ff38899fe34734ada65d697a667c8"
+    },
+    {
+      "path": "database/migrations/2023_08_11_231828_add_profile_picture_url_to_connected_instagram_accounts.php",
+      "sha256": "7343244c12f633430f83fccb9a36b6555b47bbe70d5c8816c154a7b61936be96"
+    },
+    {
+      "path": "database/migrations/2023_08_13_123757_create_google_places_table.php",
+      "sha256": "0369b04f13b6a80ae22148f42b740da202e9561bd3e31db5ee6f1e91b8f8030b"
+    },
+    {
+      "path": "database/migrations/2023_08_22_110341_create_google_access_tokens_table.php",
+      "sha256": "756312965e154770c4344fe5cf25b04f6c1f9cfd17c3c598c0df8783546534e9"
+    },
+    {
+      "path": "database/migrations/2023_08_22_111025_add_google_account_id_to_google_access_tokens_table.php",
+      "sha256": "2776f2e046dba7b1b4ff26f512a9075c85ef051e162eadb5bf2165fcbab74b1b"
+    },
+    {
+      "path": "database/migrations/2023_08_27_234746_add_name_email_to_google_access_tokens_table.php",
+      "sha256": "04233792c6623a23080aae13b6446b24ea540168482dc832c6fa2480ef473807"
+    },
+    {
+      "path": "database/migrations/2023_09_11_135359_create_facebook_connections_table.php",
+      "sha256": "5aeb50829d329af4b274dd75a15da0b1fcafbd37662138a794138218b2787b88"
+    },
+    {
+      "path": "database/migrations/2023_09_11_141904_add_facebook_account_id_to_facebook_connections.php",
+      "sha256": "96e894f3ba3bb4ca97b99c188db13ca6b56db63039ebede2b3a581b33a6d61e4"
+    },
+    {
+      "path": "database/seeders/DatabaseSeeder.php",
+      "sha256": "68eeee63d8d8c234aa886e2fb86030c5b1f2a5dc47b92e46dfefb3d5780b5a50"
+    },
+    {
+      "path": "database/seeders/UserSeeder.php",
+      "sha256": "88665787d9d904e942c1ce41d10666b56a3f1895a2fa718190534a0cabd60c72"
+    },
+    {
+      "path": "public/index.php",
+      "sha256": "c96ed6bbe80f9105534af4d1510dc79f0143e6843970dba7ddd4ec7d03097cab"
+    },
+    {
+      "path": "resources/css/app.css",
+      "sha256": "059cae4d6e5912024538db813877247cabeac1e756b65e5bc030a805d19ba437"
+    },
+    {
+      "path": "resources/js/app.js",
+      "sha256": "b578d745510d872d1e0a96409a98dbe8e6f016e614687644f5cf170f6926d00d"
+    },
+    {
+      "path": "resources/js/bootstrap.js",
+      "sha256": "175904004e5c4e3d09427f37c138fa4f6a1566f3d2d6ee75c1aa7697aafcb8a7"
+    },
+    {
+      "path": "resources/views/api/api-token-manager.blade.php",
+      "sha256": "e751ffec3e4ac8e915e1003b1c6fbc80595df9987968723f624a4898f6b8abe9"
+    },
+    {
+      "path": "resources/views/api/index.blade.php",
+      "sha256": "01601eb4d035a6fe73e1e145610c9fb0f23be1d94ff9361f2489b1c80f0e3e57"
+    },
+    {
+      "path": "resources/views/auth/confirm-password.blade.php",
+      "sha256": "819560ec88bfda7e31c80ac561ecc5f26a6fbed29d69df25fdc47723dc719163"
+    },
+    {
+      "path": "resources/views/auth/forgot-password.blade.php",
+      "sha256": "c60f727a777480021c15882b3cdf1809afe0cf0d9a251cfa351627e6c9bb2f03"
+    },
+    {
+      "path": "resources/views/auth/login.blade.php",
+      "sha256": "0f0d9a3f867dcf416cc4ff5728ff5dc5d434b26d60e505ae41cbfd451f13bc59"
+    },
+    {
+      "path": "resources/views/auth/register.blade.php",
+      "sha256": "ea7ffc7a5c5ebc868e1be6bb92a3e4b840fbad126380c202df7a53ca6bfee23d"
+    },
+    {
+      "path": "resources/views/auth/reset-password.blade.php",
+      "sha256": "0019d83a65bbfac9f3c40331f46bc41f3b6910fc473acc09686b74752c5754c1"
+    },
+    {
+      "path": "resources/views/auth/two-factor-challenge.blade.php",
+      "sha256": "ba672cbc4e8b1371dfba2b434ba9db4f64c9c0923d278ab864261351b9033b9d"
+    },
+    {
+      "path": "resources/views/auth/verify-email.blade.php",
+      "sha256": "5c7a47e69fc3c426506f484ded9a29353e7d5bed9c69b1a93fcec02b721e3a49"
+    },
+    {
+      "path": "resources/views/components/action-message.blade.php",
+      "sha256": "1d4b905a0b6232f00f3f76d6d85ec920f477cb4d5abcf6ad1623ee18e430e9f9"
+    },
+    {
+      "path": "resources/views/components/action-section.blade.php",
+      "sha256": "d812097443f1fe5dbdddd0c2bccac7860c8a7bd0171a7da70f8dc45508ccc1d4"
+    },
+    {
+      "path": "resources/views/components/application-logo.blade.php",
+      "sha256": "7f97445f5b3e8a70c61b99d5a806d963897ce08388f8242fc5b6e936e72a6fcb"
+    },
+    {
+      "path": "resources/views/components/application-mark.blade.php",
+      "sha256": "7f97445f5b3e8a70c61b99d5a806d963897ce08388f8242fc5b6e936e72a6fcb"
+    },
+    {
+      "path": "resources/views/components/authentication-card-logo.blade.php",
+      "sha256": "2d14f492a0bc6d81b14cb6476298c02be6064eb623fddf80b61c2c544ac09fd8"
+    },
+    {
+      "path": "resources/views/components/authentication-card.blade.php",
+      "sha256": "8e5d2fe167d039c596ddbd1d0d0fb417e1cec2de2d085f3c3eb4f4f356adc338"
+    },
+    {
+      "path": "resources/views/components/banner.blade.php",
+      "sha256": "9c7910a91ae1bbf6a9bfced693b91ec7d234188edf8afc8bae0705df2c278b05"
+    },
+    {
+      "path": "resources/views/components/button.blade.php",
+      "sha256": "9458e88fabb30fbf9ff9278c00c8a38d3a0d6c9df7afbf1e256488b063b78d47"
+    },
+    {
+      "path": "resources/views/components/checkbox.blade.php",
+      "sha256": "5d048298b839f56c19503cea59688c6d31576874a3f799d66450811af1d90f4a"
+    },
+    {
+      "path": "resources/views/components/confirmation-modal.blade.php",
+      "sha256": "87a071119b8c5a5772289d9cd7cff48c6bd518e50885cc2368d104c90f45e6c9"
+    },
+    {
+      "path": "resources/views/components/confirms-password.blade.php",
+      "sha256": "e6a6513ab756e2f8260fdd9042f141290754c4aea6f7b088316542e68fe92423"
+    },
+    {
+      "path": "resources/views/components/danger-button.blade.php",
+      "sha256": "fcb2b0397b6f229ca6f40688f65759f80cadbbb60eca66b103280dd72f322f1e"
+    },
+    {
+      "path": "resources/views/components/dialog-modal.blade.php",
+      "sha256": "9bd6393f2a6c15b25c6bf7920aa70b63fbd3d247286d22a9d31b5eff22f43121"
+    },
+    {
+      "path": "resources/views/components/dropdown-link.blade.php",
+      "sha256": "fcb2fdc9ce3cf5c9507f4c49b48359f268ed57895ed18ac262152b3bdd465060"
+    },
+    {
+      "path": "resources/views/components/dropdown.blade.php",
+      "sha256": "acd05dcca5d50888db5423ca5488371cd5daa98603795ff2cb669383f6c89515"
+    },
+    {
+      "path": "resources/views/components/form-section.blade.php",
+      "sha256": "d3d6eae8ce4c9e4d379eb2976446359b91beac54ab4079bdbbf2e8d956b2f8ec"
+    },
+    {
+      "path": "resources/views/components/input-error.blade.php",
+      "sha256": "eb1bb45f96e0893cde9d8a60bc247340cf85ff1670d721529115b3f63c346661"
+    },
+    {
+      "path": "resources/views/components/input.blade.php",
+      "sha256": "c78a9bd64dabfe0df5a1d6c336e23be7f8a102a6330e0a53939ad2f9dbdf9388"
+    },
+    {
+      "path": "resources/views/components/label.blade.php",
+      "sha256": "ae90330137ff955f0717de778bd134622926f67807339dda043d27ed2c42da69"
+    },
+    {
+      "path": "resources/views/components/modal.blade.php",
+      "sha256": "b6faf2ef01bdf37e7505f111920ebcb86c3ea6a3f6c108d31e3483fc61d04040"
+    },
+    {
+      "path": "resources/views/components/nav-link.blade.php",
+      "sha256": "7a659756b8a62efdf2da8d3fbed95bf8cf71120ec3a76305e489451ae913a266"
+    },
+    {
+      "path": "resources/views/components/responsive-nav-link.blade.php",
+      "sha256": "fbadd9f54ba912828b4d530fd7c5e69e64901ff6f8314e7e348f395317a72c99"
+    },
+    {
+      "path": "resources/views/components/secondary-button.blade.php",
+      "sha256": "52266b595818c878ca31ac1c3a3c1ada0977a0e0fb71a9db7da9fb215e5a8932"
+    },
+    {
+      "path": "resources/views/components/section-border.blade.php",
+      "sha256": "cd8ac794e539a9b725ae530f81b4ae3de35e4d0a3b67c0a72b4d61ffaae82ddf"
+    },
+    {
+      "path": "resources/views/components/section-title.blade.php",
+      "sha256": "3654089ec9ebe2aff8daf8c72ef275d77d7261589a2428af8d2ab56642524896"
+    },
+    {
+      "path": "resources/views/components/switchable-team.blade.php",
+      "sha256": "39d0cea994317e8c3e35370dcd337d17dad98a878f905368a586bb6910236781"
+    },
+    {
+      "path": "resources/views/components/validation-errors.blade.php",
+      "sha256": "952929f28e7eabf7a43c1ace14273c8bf342537fd6ee6f98904057e9e7d84b01"
+    },
+    {
+      "path": "resources/views/components/welcome.blade.php",
+      "sha256": "3807f4cbd1a8ce79d12b23b135f08b63407d46f2bf78114d08c147f207a624ca"
+    },
+    {
+      "path": "resources/views/connection/index.blade.php",
+      "sha256": "fef6a434568ae26f74e3fa2eee646d4cbec87d5505a55c1d2ce335d71d32d8e8"
+    },
+    {
+      "path": "resources/views/dashboard.blade.php",
+      "sha256": "2fa55a42596ec0dc9d75c2a909d413e763ac01514f09e53ab72ea1d677cd87fa"
+    },
+    {
+      "path": "resources/views/emails/team-invitation.blade.php",
+      "sha256": "b480f3de7a5788e6909c0d331e24e94aac1f9627dd821e2110f77dacbcd1d638"
+    },
+    {
+      "path": "resources/views/facebook/index.blade.php",
+      "sha256": "a14b75a275f22d0861453aa5b0566249943a2e0470a4b161273e7db49dc70a42"
+    },
+    {
+      "path": "resources/views/facebook-comments/index.blade.php",
+      "sha256": "ecb43d034c55e79184b9b3f3bf3329af26cafda9f254853dc4de3269bff5d100"
+    },
+    {
+      "path": "resources/views/instagram/index.blade.php",
+      "sha256": "af66fd74d30f0cb1725038ead36c436d32f0fc86133226a6b9e9c046c6503f72"
+    },
+    {
+      "path": "resources/views/instagram-comments/index.blade.php",
+      "sha256": "7526bcec961310f771ef154675ef3ffc7adba2801fb0db4085625fa135be5ce2"
+    },
+    {
+      "path": "resources/views/layouts/app.blade.php",
+      "sha256": "7b861178343cacb07888fc0b34c0709e4faaccb2502047cfbc7df19f5fb8aada"
+    },
+    {
+      "path": "resources/views/layouts/guest.blade.php",
+      "sha256": "09e2bd760c1d073f48a6e0c19c2f96e658634cd21ad823b5840c18f4c88a7c9a"
+    },
+    {
+      "path": "resources/views/livewire/add-google-place-modal.blade.php",
+      "sha256": "396b562c077e9d475e4b9af7f0e9cb33e5a2e82707e135962ecaf31da56e4970"
+    },
+    {
+      "path": "resources/views/livewire/facebook-comments.blade.php",
+      "sha256": "28d18c75540719e41c0dc61559c3e225ed3a0fc70a8d29670349366d5bb3d8a3"
+    },
+    {
+      "path": "resources/views/livewire/facebook-page.blade.php",
+      "sha256": "0a0393cde81ec75ec1bc4b9dbbb358e63c28353dd59d1b78b46ab2e8942eecc7"
+    },
+    {
+      "path": "resources/views/livewire/facebook-posts.blade.php",
+      "sha256": "a5fda61de615b33b293aeffa5d34e70f8b4c267cfba737af39bf07d1acec21b3"
+    },
+    {
+      "path": "resources/views/livewire/google-places-summary.blade.php",
+      "sha256": "98e1408578532e8354d997c33dc0874d54458c485f4967859fd289d9aded7a03"
+    },
+    {
+      "path": "resources/views/livewire/instagram-comments.blade.php",
+      "sha256": "43bbe0d97d73c161b3719e5e6ba9819425c3181aaf7a15576d49e2ef4f927d4b"
+    },
+    {
+      "path": "resources/views/livewire/instagram-media.blade.php",
+      "sha256": "16e3d6b9bb98f797f28a0131a1c38b8897eacfaf1779ae66a2201a01d561582b"
+    },
+    {
+      "path": "resources/views/livewire/review-page.blade.php",
+      "sha256": "775e55ef6379433ac66a50819f1d4f445f6164ca84651066aa2fff23da076b63"
+    },
+    {
+      "path": "resources/views/livewire/tabs.blade.php",
+      "sha256": "dbc247331bb8f4bb120c5dfe485e8d860ae3eb97e3286e1805125ad5da17b0dd"
+    },
+    {
+      "path": "resources/views/livewire/toast.blade.php",
+      "sha256": "1a787065682102c91f8607055b3d218855170fdc2270d000f4c7157e79b11b70"
+    },
+    {
+      "path": "resources/views/navigation-menu.blade.php",
+      "sha256": "0900481a2deb65ef287e3e917f77569aa3db218236cf309440309632b3adddf0"
+    },
+    {
+      "path": "resources/views/policy.blade.php",
+      "sha256": "dcde312d7a0ffca4e790dd2740775145abc28bc12345151cf2fe1e60b2b822a5"
+    },
+    {
+      "path": "resources/views/posts/index.blade.php",
+      "sha256": "e02b43763d2b875ecd00ae7c9e8e8f570d42b6bb959fc7a44ba5a053f4b34cad"
+    },
+    {
+      "path": "resources/views/privacy.blade.php",
+      "sha256": "de26dd1bc97ac0895000949be24b6f6bfb3d841c7b1cb8c37160c8bdc57f3685"
+    },
+    {
+      "path": "resources/views/profile/delete-user-form.blade.php",
+      "sha256": "ca199a038329ca207f42d3e004815d8d610b64c1089d0ebe97944c9361e81bee"
+    },
+    {
+      "path": "resources/views/profile/logout-other-browser-sessions-form.blade.php",
+      "sha256": "6e3283d91cfdf9e41a6674a64d67bdf1fef30186bf10d0d3cceae5025909b702"
+    },
+    {
+      "path": "resources/views/profile/show.blade.php",
+      "sha256": "140a1a9a3a81f88f767348bf5ba2dd54b5e76362ad55fc09039a1ecedc2fc656"
+    },
+    {
+      "path": "resources/views/profile/two-factor-authentication-form.blade.php",
+      "sha256": "5397033d6d07186bea04c15ca8eed25209d89e540a539745da744ebce464a51b"
+    },
+    {
+      "path": "resources/views/profile/update-password-form.blade.php",
+      "sha256": "e4bdd1db19f0e83864d8d1b3f5de89180b50cbfad30840a928d915f2d281f0b0"
+    },
+    {
+      "path": "resources/views/profile/update-profile-information-form.blade.php",
+      "sha256": "d55fdc5b430125d7b3b8fae9050b54930824676f3f15d8aac87ee9931fea7890"
+    },
+    {
+      "path": "resources/views/review/index.blade.php",
+      "sha256": "b1568cce97f1a3af46ae56d44f0091831b135790d230c59e7ed7119f2f535d86"
+    },
+    {
+      "path": "resources/views/terms.blade.php",
+      "sha256": "28977731d1e743986857563c778e91235794ed9ea3cd9d94f93d74cddbb32231"
+    },
+    {
+      "path": "resources/views/welcome.blade.php",
+      "sha256": "6557df8644df33479d4c7c6c2d1d6c912548a09531cec656dc89662cbd5feee3"
+    },
+    {
+      "path": "routes/api.php",
+      "sha256": "b9633c027cca4f770a81885d70feda57d46f98a60d36401cf5d5eb4c850aefbe"
+    },
+    {
+      "path": "routes/channels.php",
+      "sha256": "5c776998675a7c7d3303b3cd0517e314755cd9d582c17b18238c3686b17d76ac"
+    },
+    {
+      "path": "routes/console.php",
+      "sha256": "69ec50e361f429e7ffaf95011f9e3cab75481ad753405755580e8e89b1518b20"
+    },
+    {
+      "path": "routes/web.php",
+      "sha256": "2346eaea8bceb881a59bb0e189d2383095fcc8baecf619f22b5be53f59333830"
+    },
+    {
+      "path": "tests/CreatesApplication.php",
+      "sha256": "ff49d2d2197546e6730769fd4f11e1acf7169b83cdeac102af5d77c07f748898"
+    },
+    {
+      "path": "tests/Feature/ApiTokenPermissionsTest.php",
+      "sha256": "8bee32811c51c8876abe3dce12c2687fb38694ceed5b018165e2d145fee9859e"
+    },
+    {
+      "path": "tests/Feature/AuthenticationTest.php",
+      "sha256": "99686d2caf556531594937cfa9ee8e8fdc22d2d7575a1b8f49b8eca6a416b4ab"
+    },
+    {
+      "path": "tests/Feature/BrowserSessionsTest.php",
+      "sha256": "99be33fb29b0970950ec1a5d7f02fc0d15dab6a0e29308b4bba1dcfc8242666a"
+    },
+    {
+      "path": "tests/Feature/CreateApiTokenTest.php",
+      "sha256": "6b989ee08ef7e46d8d6d76200246c9b58fc8404c6c284bfaaace551606d2dbe4"
+    },
+    {
+      "path": "tests/Feature/DeleteAccountTest.php",
+      "sha256": "453ec56967e1a462e20eca13c3ed8f18168d9b3556906a9a85f81353398e7d0a"
+    },
+    {
+      "path": "tests/Feature/DeleteApiTokenTest.php",
+      "sha256": "0eca057aa9310ea948f90f17bc45e5fd5a98ebe833feb32c2aefd72ea208f0a1"
+    },
+    {
+      "path": "tests/Feature/EmailVerificationTest.php",
+      "sha256": "f64b56d2d2f81c55e20a25155a3cbcfce77c2cb8807d930656298b7c38d09546"
+    },
+    {
+      "path": "tests/Feature/ExampleTest.php",
+      "sha256": "aaa4a192fb4aa96d4e81eda06a29968da3d9a73b71026b87a67297e66dd985b8"
+    },
+    {
+      "path": "tests/Feature/PasswordConfirmationTest.php",
+      "sha256": "40cee5d365f2c6f44ea27dd5ee1b318b464a92b03ac425df3c35df8ab3886320"
+    },
+    {
+      "path": "tests/Feature/PasswordResetTest.php",
+      "sha256": "8665c013cc0e85878d7b984affb465616e9188ca98848e3b6bc21228c68deb6a"
+    },
+    {
+      "path": "tests/Feature/ProfileInformationTest.php",
+      "sha256": "b8c3eb7f1a0476c6cebe581bc3efe9da9bd65c17501aa94ea13c4117f679f1f7"
+    },
+    {
+      "path": "tests/Feature/RegistrationTest.php",
+      "sha256": "598f3d23a92efa788443c2a66980d05e5b27761cebb5b672ea22668e2452b6da"
+    },
+    {
+      "path": "tests/Feature/TwoFactorAuthenticationSettingsTest.php",
+      "sha256": "be297bb1261e8691835059bf8d4bcc395b067addc62444c03eeca01871074801"
+    },
+    {
+      "path": "tests/Feature/UpdatePasswordTest.php",
+      "sha256": "4b8ab35ea322963c0ba65802145fbd3f2a77c41ad5b6541dcbdeafc65d4cb06e"
+    },
+    {
+      "path": "tests/TestCase.php",
+      "sha256": "fde47044bae82a492f646384cbc1e636b93c6bf0cea7047c3631e6a26736154d"
+    },
+    {
+      "path": "tests/Unit/ExampleTest.php",
+      "sha256": "ffacae5c1a2a44c809420af5b3b404910da1b12167d58764dac6d10b8ba8cfaf"
+    }
+  ]
+}

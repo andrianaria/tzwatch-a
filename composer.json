@@ -1,0 +1,79 @@
+{
+    "name": "rollrock/tzwatch-a",
+    "type": "project",
+    "description": "Roll&Rock review and social operations application source",
+    "keywords": [
+        "laravel",
+        "framework"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "bronhy/google-my-business-php-client": "4.9",
+        "facebook/graph-sdk": "^5.1",
+        "firebase/php-jwt": "^6.8",
+        "google/apiclient": "^2.11",
+        "google/cloud-translate": "^1.15",
+        "guzzlehttp/guzzle": "^7.8",
+        "laravel/framework": "^10.10",
+        "laravel/jetstream": "^3.2",
+        "laravel/sanctum": "^3.2",
+        "laravel/socialite": "^5.9",
+        "laravel/tinker": "^2.8",
+        "livewire/livewire": "^2.12",
+        "nesbot/carbon": "^2.69",
+        "socialiteproviders/instagram": "*",
+        "wire-elements/modal": "^1.0"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.9.1",
+        "laravel/pint": "^1.0",
+        "laravel/sail": "^1.18",
+        "mockery/mockery": "^1.4.4",
+        "nunomaduro/collision": "^7.0",
+        "phpunit/phpunit": "^10.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        },
+        "files": [
+            "app/Helpers/StarRatingHelper.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
